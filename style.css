@@ -1050,7 +1050,9 @@ h1, h2, h3, h4, h5, h6 {
   }
 
   .hero {
-    padding: 100px 0 60px;
+    min-height: auto;
+    padding: 120px 0 60px;
+    justify-content: flex-start;
   }
 
   .hero-marquee-track span {
